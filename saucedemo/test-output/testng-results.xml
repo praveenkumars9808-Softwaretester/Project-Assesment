@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="9" passed="9" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-27T09:15:24 IST" name="Default suite" finished-at="2026-03-27T09:15:30 IST" duration-ms="6226">
+    <groups>
+    </groups>
+    <test started-at="2026-03-27T09:15:24 IST" name="Default test" finished-at="2026-03-27T09:15:30 IST" duration-ms="6226">
+      <class name="com.sd.testrunner.SauceDemoTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.sd.testrunner.SauceDemoTest@52d239ba]" started-at="2026-03-27T09:15:19 IST" name="setup" finished-at="2026-03-27T09:15:24 IST" duration-ms="4906" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="initializePages()[pri:0, instance:com.sd.testrunner.SauceDemoTest@52d239ba]" started-at="2026-03-27T09:15:24 IST" name="initializePages" finished-at="2026-03-27T09:15:24 IST" duration-ms="40" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializePages -->
+        <test-method signature="invalidLoginTest()[pri:1, instance:com.sd.testrunner.SauceDemoTest@52d239ba]" started-at="2026-03-27T09:15:24 IST" name="invalidLoginTest" finished-at="2026-03-27T09:15:25 IST" duration-ms="819" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidLoginTest -->
+        <test-method signature="validLoginTest()[pri:2, instance:com.sd.testrunner.SauceDemoTest@52d239ba]" started-at="2026-03-27T09:15:25 IST" name="validLoginTest" finished-at="2026-03-27T09:15:26 IST" duration-ms="889" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLoginTest -->
+        <test-method signature="addProductToCartTest()[pri:0, instance:com.sd.testrunner.SauceDemoTest@52d239ba]" started-at="2026-03-27T09:15:26 IST" name="addProductToCartTest" finished-at="2026-03-27T09:15:26 IST" depends-on-methods="com.sd.testrunner.SauceDemoTest.validLoginTest" duration-ms="226" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProductToCartTest -->
+        <test-method signature="fetchProductDetailsTest()[pri:0, instance:com.sd.testrunner.SauceDemoTest@52d239ba]" started-at="2026-03-27T09:15:26 IST" name="fetchProductDetailsTest" finished-at="2026-03-27T09:15:28 IST" depends-on-methods="com.sd.testrunner.SauceDemoTest.validLoginTest" duration-ms="1764" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fetchProductDetailsTest -->
+        <test-method signature="navigateToCartTest()[pri:0, instance:com.sd.testrunner.SauceDemoTest@52d239ba]" started-at="2026-03-27T09:15:28 IST" name="navigateToCartTest" finished-at="2026-03-27T09:15:28 IST" depends-on-methods="com.sd.testrunner.SauceDemoTest.addProductToCartTest" duration-ms="241" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- navigateToCartTest -->
+        <test-method signature="checkoutTest()[pri:0, instance:com.sd.testrunner.SauceDemoTest@52d239ba]" started-at="2026-03-27T09:15:28 IST" name="checkoutTest" finished-at="2026-03-27T09:15:28 IST" depends-on-methods="com.sd.testrunner.SauceDemoTest.navigateToCartTest" duration-ms="164" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkoutTest -->
+        <test-method signature="enterCheckoutDetailsTest()[pri:0, instance:com.sd.testrunner.SauceDemoTest@52d239ba]" started-at="2026-03-27T09:15:28 IST" name="enterCheckoutDetailsTest" finished-at="2026-03-27T09:15:29 IST" depends-on-methods="com.sd.testrunner.SauceDemoTest.checkoutTest" duration-ms="878" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterCheckoutDetailsTest -->
+        <test-method signature="overviewTest()[pri:0, instance:com.sd.testrunner.SauceDemoTest@52d239ba]" started-at="2026-03-27T09:15:29 IST" name="overviewTest" finished-at="2026-03-27T09:15:30 IST" depends-on-methods="com.sd.testrunner.SauceDemoTest.enterCheckoutDetailsTest" duration-ms="312" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- overviewTest -->
+        <test-method signature="completeOrderTest()[pri:0, instance:com.sd.testrunner.SauceDemoTest@52d239ba]" started-at="2026-03-27T09:15:30 IST" name="completeOrderTest" finished-at="2026-03-27T09:15:30 IST" depends-on-methods="com.sd.testrunner.SauceDemoTest.overviewTest" duration-ms="642" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- completeOrderTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.sd.testrunner.SauceDemoTest@52d239ba]" started-at="2026-03-27T09:15:30 IST" name="tearDown" finished-at="2026-03-27T09:15:31 IST" duration-ms="434" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.sd.testrunner.SauceDemoTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

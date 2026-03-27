@@ -1,0 +1,46 @@
+2026-03-27 06:21:25 [main] INFO  Baseclass - ========== Test Suite Execution Started ==========
+2026-03-27 06:21:25 [main] INFO  Baseclass - Launching Chrome browser with custom options
+2026-03-27 06:21:30 [main] INFO  Baseclass - Browser launched successfully
+2026-03-27 06:21:30 [main] INFO  Baseclass - Browser window maximized
+2026-03-27 06:21:30 [main] INFO  Baseclass - Implicit wait set to 30 seconds
+2026-03-27 06:21:31 [main] INFO  Baseclass - Navigated to URL: https://www.saucedemo.com/
+2026-03-27 06:21:31 [main] INFO  SauceDemoTest - Starting Invalid Login Test
+2026-03-27 06:21:32 [main] INFO  SauceDemoTest - Invalid Login Test Completed
+2026-03-27 06:21:32 [main] INFO  SauceDemoTest - Starting Valid Login Test
+2026-03-27 06:21:33 [main] INFO  SauceDemoTest - Valid Login Successful
+2026-03-27 06:21:33 [main] INFO  SauceDemoTest - Adding product to cart
+2026-03-27 06:21:33 [main] INFO  SauceDemoTest - Product added to cart successfully
+2026-03-27 06:21:33 [main] INFO  SauceDemoTest - Fetching product details
+2026-03-27 06:21:35 [main] INFO  SauceDemoTest - Product details saved to Excel
+2026-03-27 06:21:35 [main] INFO  SauceDemoTest - Navigating to cart page
+2026-03-27 06:21:35 [main] INFO  SauceDemoTest - Clicking checkout button
+2026-03-27 06:21:35 [main] INFO  SauceDemoTest - Entering checkout details
+2026-03-27 06:21:36 [main] INFO  SauceDemoTest - Validating overview page and capturing screenshot
+2026-03-27 06:21:36 [main] INFO  SauceDemoTest - Screenshot captured at: C:\ProjectFiles\saucedemo/screenshots/checkoutOverview_27-03-2026_06-21-31.png
+2026-03-27 06:21:37 [main] INFO  SauceDemoTest - Completing order and logging out
+2026-03-27 06:21:37 [main] INFO  Baseclass - Closing browser and ending test execution
+2026-03-27 06:21:37 [main] INFO  Baseclass - Browser closed successfully
+2026-03-27 06:21:37 [main] INFO  Baseclass - ========== Test Suite Execution Completed ==========
+2026-03-27 09:15:19 [main] INFO  Baseclass - ========== Test Suite Execution Started ==========
+2026-03-27 09:15:19 [main] INFO  Baseclass - Launching Chrome browser with custom options
+2026-03-27 09:15:23 [main] INFO  Baseclass - Browser launched successfully
+2026-03-27 09:15:23 [main] INFO  Baseclass - Browser window maximized
+2026-03-27 09:15:23 [main] INFO  Baseclass - Implicit wait set to 30 seconds
+2026-03-27 09:15:24 [main] INFO  Baseclass - Navigated to URL: https://www.saucedemo.com/
+2026-03-27 09:15:24 [main] INFO  SauceDemoTest - Starting Invalid Login Test
+2026-03-27 09:15:25 [main] INFO  SauceDemoTest - Invalid Login Test Completed
+2026-03-27 09:15:25 [main] INFO  SauceDemoTest - Starting Valid Login Test
+2026-03-27 09:15:26 [main] INFO  SauceDemoTest - Valid Login Successful
+2026-03-27 09:15:26 [main] INFO  SauceDemoTest - Adding product to cart
+2026-03-27 09:15:26 [main] INFO  SauceDemoTest - Product added to cart successfully
+2026-03-27 09:15:26 [main] INFO  SauceDemoTest - Fetching product details
+2026-03-27 09:15:28 [main] INFO  SauceDemoTest - Product details saved to Excel
+2026-03-27 09:15:28 [main] INFO  SauceDemoTest - Navigating to cart page
+2026-03-27 09:15:28 [main] INFO  SauceDemoTest - Clicking checkout button
+2026-03-27 09:15:28 [main] INFO  SauceDemoTest - Entering checkout details
+2026-03-27 09:15:29 [main] INFO  SauceDemoTest - Validating overview page and capturing screenshot
+2026-03-27 09:15:30 [main] INFO  SauceDemoTest - Screenshot captured at: C:\ProjectFiles\saucedemo/screenshots/checkoutOverview_27-03-2026_09-15-24.png
+2026-03-27 09:15:30 [main] INFO  SauceDemoTest - Completing order and logging out
+2026-03-27 09:15:30 [main] INFO  Baseclass - Closing browser and ending test execution
+2026-03-27 09:15:31 [main] INFO  Baseclass - Browser closed successfully
+2026-03-27 09:15:31 [main] INFO  Baseclass - ========== Test Suite Execution Completed ==========
